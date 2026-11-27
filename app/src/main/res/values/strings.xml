@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">LifecycleCounterEventRegistration</string>
+    <string name="title_counter">Lifecycle Counter</string>
+    <string name="title_event_registration">Event Registration</string>
+    <string name="count_button_text">Tap to Count</string>
+    <string name="reg_title">Event Registration</string>
+    <string name="email_hint">Enter student email</string>
+    <string name="email_label">Student Email</string>
+    <string name="register_button">Register</string>
+    <string name="error_empty_email">Enter your student email first.</string>
+    <string name="registered_prefix">Registered: </string>
+    <string name="btn_linear">Open Linear Layout</string>
+    <string name="btn_relative">Open Relative Layout</string>
+    <string name="btn_return_home">Return to Main</string>
+</resources>
